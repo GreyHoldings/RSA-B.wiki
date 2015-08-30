@@ -3,8 +3,7 @@
 <i>Whatever words we utter should be chosen with care, for people will hear them -- and be influenced by them.</i>
 
 ###Introduction
-<p>RSA-B <i>for</i> <b>Business</b> is a secure business messenger for office and remote-user communication that
-minimises the chance of sensitive and business critical information being released.</p>
+<p>RSA-B <i>for</i> <b>Business</b> is a secure business messenger for office and remote-user communication that minimises the chance of sensitive and business critical information being released.</p>
 <p>RSA-B <i>for</i> <b>Business</b> differs from other commercial messaging systems, which are largely designed with consumers in mind. By contrast, RSA-B <i>for</i> <b>Business</b> is designed for business users, with security, flexibility and ease of use as its core philosophical objectives. It is the only messaging
 package to be designed exclusively for business.</p>
 <p>At LCR Design, we understand that one security failure could mean the leaking of highly sensitive
@@ -39,12 +38,12 @@ network security manager to view at any time, allowing immediate threat
 response.
 
 ###Flexibility
-The measure of intelligence is the ability to change. -- Albert Einstein
+<i>The measure of intelligence is the ability to change. -- Albert Einstein</i>
 
-In business flexibility can be the key to succeeding or not, between profit and loss, as a business
+<p>In business flexibility can be the key to succeeding or not, between profit and loss, as a business
 either struggles to come to terms with new markets, or embraces the opportunities they bring.
 When change needs to occur it needs to occur quickly, easily and without overly costly
-restructuring. For this reason, we designed RSA-B <i>for</i> <b>Business</b> ​with the ability to grow and change as technology and cultures move forward in new and often unexpected ways.
+restructuring. For this reason, we designed RSA-B <i>for</i> <b>Business</b> ​with the ability to grow and change as technology and cultures move forward in new and often unexpected ways.</p>
 
 <u>Core Principles</u>
 ● USE ONLY WHAT YOU NEED: Complex code libraries, large feature-sets and layered
@@ -61,9 +60,9 @@ Business ​for almost any communications task your business might have.
 allows new features to be added on the fly without compromising core
 functionality or security.
 
-<u>Ease of Use</u>
-<i>This is what customers pay us for – to sweat all these details so it’s easy and pleasant for them to
-use our computers.</i> -- Steve Jobs
+<p><u>Ease of Use</u></p>
+<p><i>This is what customers pay us for – to sweat all these details so it’s easy and pleasant for them to
+use our computers.</i> -- Steve Jobs</p>
 
 <u>Core Principles</u>
 
