@@ -64,7 +64,7 @@ functionality or security.
 <p><i>This is what customers pay us for – to sweat all these details so it’s easy and pleasant for them to
 use our computers.</i> -- Steve Jobs</p>
 
-<u>Core Principles</u>
+<p><u>Core Principles</u></p>
 
 ● EASY TO USE MEANS PRODUCTIVE: Our program is simple, quick and easy to use,
 meaning less time spent on training, and troubleshooting, a more streamlines
@@ -77,6 +77,6 @@ productivity, to their engagement with the business as a whole. For this reason
 RSA-B for Business ​includes multiple pre-set business stylings, as well as the ability
 to create and set your own.
 
-● MAKE EVERYTHING ACCESSIBLE: With the RSA-B for Business messenger every
+● MAKE EVERYTHING ACCESSIBLE: With the RSA-B <i>for</i> <b>Business</b> messenger every
 feature is accessible from within two clicks of the main app screen, including all 
 out of the box features and settings.
