@@ -1,6 +1,6 @@
 #RSA­-B for Business
 ##Technical Specification
-<i>"Whatever words we utter should be chosen with care, for people will hear them -- and be influenced by them.”</i>
+<i>Whatever words we utter should be chosen with care, for people will hear them -- and be influenced by them.</i>
 
 ###Introduction
 <p>RSA-B for Business is a secure business messenger for office and remote-user communication that
